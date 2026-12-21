@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate a professional PDF resume for Clarke Plumo - Principal Software Engineer."""
+"""Generate a professional PDF resume for Clarke Plumo - Senior Full-stack Engineer."""
 
 from reportlab.lib.pagesizes import letter
 from reportlab.lib.styles import ParagraphStyle
@@ -146,7 +146,7 @@ def build_resume():
 
     # Header
     story.append(Paragraph("CLARKE PLUMO", styles['name']))
-    story.append(Paragraph("Principal Software Engineer", styles['title']))
+    story.append(Paragraph("Senior Full-stack Engineer", styles['title']))
     story.append(Paragraph(
         "clarke.plumo@gmail.com  \u2022  github.com/clrke  \u2022  linkedin.com/in/clrke  \u2022  Philippines",
         styles['contact']
@@ -155,15 +155,29 @@ def build_resume():
     # Summary
     add_section_header(story, styles, "Professional Summary")
     story.append(Paragraph(
-        "Principal-level engineer with 10+ years designing and delivering high-scale systems across fintech, "
+        "Senior full-stack engineer with 10+ years designing and delivering high-scale systems across fintech, "
         "Web3, and consumer products. Track record of architecting platforms that process millions of transactions, "
         "leading distributed engineering teams, and founding technology-driven businesses. Deep expertise in "
-        "full-stack development, blockchain infrastructure, and system design at scale.",
+        "full-stack development, blockchain infrastructure, and system design at scale. "
+        "Builds and runs AI agent orchestration in production (Expeditus Orchestra) and uses Claude Code as a primary development tool.",
         styles['summary']
     ))
 
     # Professional Experience
     add_section_header(story, styles, "Professional Experience")
+
+    add_job(story, styles,
+        company="Expeditus Orchestra (personal project, private repo)",
+        role="Creator & Lead Engineer",
+        date="Feb 2026 \u2013 Present",
+        description="Production platform that runs and supervises concurrent Claude Code agents as isolated child processes, one per project, managed through Discord. 420+ commits, running nonstop under PM2.",
+        bullets=[
+            "Built the bridge server, Discord service and browser extension in TypeScript (~9,600 LOC)",
+            "Per-project mutex queues with safe process-tree teardown; exponential-backoff retry with multi-provider model fallback",
+            "Automatic context-window management: compaction at 75% utilization and session rollover via durable handoff documents",
+            "Persistent cross-session USD cost accounting; autonomous decision loop with urgency scoring and a hard kill-switch"
+        ]
+    )
 
     add_job(story, styles,
         company="Metagood (OnChainMonkey & Osura)",
@@ -212,7 +226,7 @@ def build_resume():
         date="2021 \u2013 Present",
         description="Founded and lead technology operations for a multi-branch pharmaceutical distribution company.",
         bullets=[
-            "Scaled operations from 1 to 4 pharmacy branches across Tarlac, Philippines",
+            "Scaled operations from 1 to 3 pharmacy branches across Tarlac, Philippines",
             "Architected distributed attendance system with biometric integration; achieved 99% data sync reduction",
             "Built multi-database inventory and quotation platform (Django, SQL Server, PostgreSQL)",
             "Developed GPS tracking system for delivery fleet management and route optimization",
@@ -235,7 +249,7 @@ def build_resume():
 
     add_job(story, styles,
         company="BetterGovPH",
-        role="Technical Contributor",
+        role="Early Contributor",
         date="2025",
         description="Contributing to open-source initiative modernizing Philippine government digital services.",
         bullets=[
@@ -255,6 +269,7 @@ def build_resume():
         ("Infrastructure", "AWS, Digital Ocean, Terraform, Docker, Kubernetes"),
         ("Blockchain", "Ethereum, Bitcoin Ordinals, Stacks, Smart Contracts, ethers.js"),
         ("Frontend", "React, Web3, GraphQL, REST API Design"),
+        ("AI", "Claude Code, Agent Orchestration, MCP, Context Window Management, Prompt Engineering"),
         ("Specialized", "Unity/VR Development, Machine Learning, System Design"),
     ]
 

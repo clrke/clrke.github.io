@@ -73,7 +73,7 @@ function About() {
         <h2>About</h2>
         <div className="about-text">
           <p>
-            Principal-level engineer with 10+ years designing and delivering
+            Senior full-stack engineer with 10+ years designing and delivering
             high-scale systems across fintech, Web3, and consumer products.
             Track record of architecting platforms that process millions of
             transactions, leading distributed engineering teams, and founding

@@ -1,6 +1,6 @@
 # Clarke Plumo
 
-**Principal Software Engineer**
+**Senior Full-stack Engineer**
 
 clarke.plumo@gmail.com | [github.com/clrke](https://github.com/clrke) | [linkedin.com/in/clrke](https://linkedin.com/in/clrke) | Philippines
 
@@ -8,11 +8,22 @@ clarke.plumo@gmail.com | [github.com/clrke](https://github.com/clrke) | [linkedi
 
 ## Professional Summary
 
-Principal-level engineer with 10+ years designing and delivering high-scale systems across fintech, Web3, and consumer products. Track record of architecting platforms that process millions of transactions, leading distributed engineering teams, and founding technology-driven businesses. Deep expertise in full-stack development, blockchain infrastructure, and system design at scale. Active Claude Code power user — leveraging AI-assisted development for rapid prototyping, code review, and architectural exploration.
+Senior full-stack engineer with 10+ years designing and delivering high-scale systems across fintech, Web3, and consumer products. Track record of architecting platforms that process millions of transactions, leading distributed engineering teams, and founding technology-driven businesses. Deep expertise in full-stack development, blockchain infrastructure, and system design at scale. Builds and runs AI agent orchestration in production (Expeditus Orchestra) and uses Claude Code as a primary development tool.
 
 ---
 
 ## Professional Experience
+
+### Creator & Lead Engineer
+**Expeditus Orchestra** (personal project, private repo) | Feb 2026 – Present
+
+Production platform that runs and supervises concurrent Claude Code agents as isolated child processes, one per project, managed through Discord. 420+ commits, running nonstop under PM2.
+
+- Built the bridge server, Discord service and browser extension in TypeScript (~9,600 LOC)
+- Per-project mutex queues with safe process-tree teardown; exponential-backoff retry with multi-provider model fallback
+- Automatic context-window management: compaction at 75% utilization and session rollover via durable handoff documents
+- Persistent cross-session USD cost accounting; autonomous decision loop with urgency scoring and a hard kill-switch
+- Custom MCP server built on the official Python SDK, wired into daily agent tooling
 
 ### Senior Full-stack Engineer
 **Metagood (OnChainMonkey & Osura)** | 2021 – 2025
@@ -53,7 +64,7 @@ Applied machine learning to telecommunications data for one of the Philippines' 
 
 Founded and lead technology operations for a multi-branch pharmaceutical distribution company.
 
-- Scaled operations from 1 to 4 pharmacy branches across Tarlac, Philippines
+- Scaled operations from 1 to 3 pharmacy branches across Tarlac, Philippines
 - Architected distributed attendance system with biometric integration; achieved 99% data sync reduction
 - Built multi-database inventory and quotation platform (Django, SQL Server, PostgreSQL)
 - Developed GPS tracking system for delivery fleet management and route optimization
@@ -69,7 +80,7 @@ Designing and developing a VR fitness game for Meta Quest platforms.
 - Implemented fitness tracking for 15+ real-world movements with form validation
 - Engineered localization framework supporting 34+ languages including RTL scripts
 
-### Technical Contributor
+### Early Contributor
 **BetterGovPH** | 2025
 
 Contributing to open-source initiative modernizing Philippine government digital services.
@@ -91,7 +102,7 @@ Contributing to open-source initiative modernizing Philippine government digital
 | **Infrastructure** | AWS, Digital Ocean, Terraform, Docker, Kubernetes |
 | **Blockchain** | Ethereum, Bitcoin Ordinals, Stacks, Smart Contracts, ethers.js |
 | **Frontend** | React, Web3, GraphQL, REST API Design |
-| **AI Tools** | Claude Code, AI-Assisted Development, Prompt Engineering |
+| **AI** | Claude Code, Agent Orchestration, MCP, Context Window Management, Prompt Engineering |
 | **Specialized** | Unity/VR Development, Machine Learning, System Design |
 
 ---
