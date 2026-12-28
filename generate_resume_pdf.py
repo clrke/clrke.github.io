@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Generate a professional PDF resume for Clarke Plumo - Senior Full-stack Engineer."""
 
+import os
+
 from reportlab.lib.pagesizes import letter
 from reportlab.lib.styles import ParagraphStyle
 from reportlab.lib.units import inch
@@ -9,6 +11,11 @@ from reportlab.platypus import (
     SimpleDocTemplate, Paragraph, Spacer, HRFlowable, Table, TableStyle
 )
 from reportlab.lib.enums import TA_CENTER, TA_LEFT, TA_RIGHT
+
+# Written into public/ so the site serves it at /Clarke_Plumo_Resume.pdf.
+OUTPUT = os.path.join(
+    os.path.dirname(os.path.abspath(__file__)), "public", "Clarke_Plumo_Resume.pdf"
+)
 
 # Professional color palette
 NAVY = HexColor("#1e3a5f")
@@ -133,7 +140,7 @@ def add_job(story, styles, company, role, date, description, bullets):
 
 def build_resume():
     doc = SimpleDocTemplate(
-        "Clarke_Plumo_Resume.pdf",
+        OUTPUT,
         pagesize=letter,
         rightMargin=0.55*inch,
         leftMargin=0.55*inch,
@@ -281,7 +288,7 @@ def build_resume():
 
     # Build PDF
     doc.build(story)
-    print("Resume PDF generated: Clarke_Plumo_Resume.pdf")
+    print(f"Resume PDF generated: {os.path.relpath(OUTPUT)}")
 
 
 if __name__ == "__main__":

@@ -32,4 +32,15 @@ describe('App', () => {
     render(<App />)
     expect(screen.getByRole('heading', { name: 'Contact' })).toBeInTheDocument()
   })
+
+  it('links the resume PDF from the header and from Contact', () => {
+    render(<App />)
+    const links = screen.getAllByRole('link', { name: /resume/i })
+    expect(links).toHaveLength(2)
+    for (const link of links) {
+      expect(link).toHaveAttribute('href', '/Clarke_Plumo_Resume.pdf')
+    }
+    const contact = document.getElementById('contact')
+    expect(contact).toContainElement(links[1])
+  })
 })

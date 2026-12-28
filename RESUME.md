@@ -15,6 +15,7 @@ Senior full-stack engineer with 10+ years designing and delivering high-scale sy
 ## Professional Experience
 
 ### Creator & Lead Engineer
+
 **Expeditus Orchestra** (personal project, private repo) | Feb 2026 – Present
 
 Production platform that runs and supervises concurrent Claude Code agents as isolated child processes, one per project, managed through Discord. 420+ commits, running nonstop under PM2.
@@ -26,6 +27,7 @@ Production platform that runs and supervises concurrent Claude Code agents as is
 - Custom MCP server built on the official Python SDK, wired into daily agent tooling
 
 ### Senior Full-stack Engineer
+
 **Metagood (OnChainMonkey & Osura)** | 2021 – 2025
 
 Led architecture and development of multi-chain NFT platform serving 10,000+ token holders across Ethereum, Bitcoin, and Stacks blockchains.
@@ -37,6 +39,7 @@ Led architecture and development of multi-chain NFT platform serving 10,000+ tok
 - Developed Osura marketplace for Bitcoin Ordinals with inscription and trading capabilities
 
 ### Lead Back-end Engineer
+
 **Union Bank of the Philippines** (via White Cloak Technologies) | 2017 – 2020
 
 Led backend engineering for UnionBank Online, a mobile banking platform serving millions of active users.
@@ -47,6 +50,7 @@ Led backend engineering for UnionBank Online, a mobile banking platform serving 
 - Mentored junior engineers and coordinated with cross-functional teams across mobile, QA, and operations
 
 ### Data Scientist
+
 **Smart Communications** (via Solutions Resource Inc.) | 2014 – 2016
 
 Applied machine learning to telecommunications data for one of the Philippines' largest telcos.
@@ -60,6 +64,7 @@ Applied machine learning to telecommunications data for one of the Philippines' 
 ## Entrepreneurship & Leadership
 
 ### Chief Technology Officer
+
 **AtmosMed Pharmacy** | 2021 – Present
 
 Founded and lead technology operations for a multi-branch pharmaceutical distribution company.
@@ -71,6 +76,7 @@ Founded and lead technology operations for a multi-branch pharmaceutical distrib
 - Deployed cloud infrastructure on Digital Ocean using Terraform with automated CI/CD pipelines
 
 ### Founder & Lead Developer
+
 **Squatopia** | 2024 – Present
 
 Designing and developing a VR fitness game for Meta Quest platforms.
@@ -81,6 +87,7 @@ Designing and developing a VR fitness game for Meta Quest platforms.
 - Engineered localization framework supporting 34+ languages including RTL scripts
 
 ### Early Contributor
+
 **BetterGovPH** | 2025
 
 Contributing to open-source initiative modernizing Philippine government digital services.
@@ -94,16 +101,16 @@ Contributing to open-source initiative modernizing Philippine government digital
 
 ## Technical Expertise
 
-| Domain | Technologies |
-|--------|-------------|
-| **Languages** | TypeScript, JavaScript, Python, Java, Go, C#, Solidity |
-| **Backend** | Node.js, Spring Boot, FastAPI, Django, Express |
-| **Data** | PostgreSQL, MySQL, MongoDB, Redis, SQL Server |
-| **Infrastructure** | AWS, Digital Ocean, Terraform, Docker, Kubernetes |
-| **Blockchain** | Ethereum, Bitcoin Ordinals, Stacks, Smart Contracts, ethers.js |
-| **Frontend** | React, Web3, GraphQL, REST API Design |
-| **AI** | Claude Code, Agent Orchestration, MCP, Context Window Management, Prompt Engineering |
-| **Specialized** | Unity/VR Development, Machine Learning, System Design |
+| Domain             | Technologies                                                                         |
+| ------------------ | ------------------------------------------------------------------------------------ |
+| **Languages**      | TypeScript, JavaScript, Python, Java, Go, C#, Solidity                               |
+| **Backend**        | Node.js, Spring Boot, FastAPI, Django, Express                                       |
+| **Data**           | PostgreSQL, MySQL, MongoDB, Redis, SQL Server                                        |
+| **Infrastructure** | AWS, Digital Ocean, Terraform, Docker, Kubernetes                                    |
+| **Blockchain**     | Ethereum, Bitcoin Ordinals, Stacks, Smart Contracts, ethers.js                       |
+| **Frontend**       | React, Web3, GraphQL, REST API Design                                                |
+| **AI**             | Claude Code, Agent Orchestration, MCP, Context Window Management, Prompt Engineering |
+| **Specialized**    | Unity/VR Development, Machine Learning, System Design                                |
 
 ---
 

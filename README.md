@@ -41,7 +41,9 @@ Dependabot opens grouped update PRs weekly for npm and monthly for Actions. The 
 
 ## Other files
 
-- `RESUME.md` and `Clarke_Plumo_Resume.pdf`: resume sources. `generate_resume_pdf.py` builds the PDF and needs `reportlab`.
+- `RESUME.md` and `public/Clarke_Plumo_Resume.pdf`: the resume, served at https://clrke.github.io/Clarke_Plumo_Resume.pdf and linked from the header and Contact. `generate_resume_pdf.py` rebuilds the PDF into `public/` and needs `reportlab`.
+- `public/robots.txt` and `public/sitemap.xml`: for search engines. Add any new page to the sitemap.
+- `index.html` holds the page title, link-preview tags and Person JSON-LD (schema.org) with the profile links.
 
 ## License
 

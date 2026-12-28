@@ -1,3 +1,5 @@
+import { RESUME_URL } from '../lib/resume'
+
 function Header() {
   return (
     <header className="header">
@@ -10,6 +12,9 @@ function Header() {
           <a href="#experience">experience</a>
           <a href="#projects">projects</a>
           <a href="#contact">contact</a>
+          <a href={RESUME_URL} target="_blank" rel="noopener noreferrer">
+            resume
+          </a>
         </nav>
       </div>
     </header>

@@ -644,6 +644,9 @@ body {
 .contact-link.email svg {
   color: #ea4335;
 }
+.contact-link.resume svg {
+  color: #2563eb;
+}
 
 /* Footer */
 .footer {
