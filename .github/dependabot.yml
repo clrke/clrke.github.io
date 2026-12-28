@@ -14,6 +14,10 @@ updates:
       production-dependencies:
         dependency-type: production
         update-types: [minor, patch]
+    ignore:
+      # plugin-react 5+ needs Vite 7/8; skip its majors until Vite is upgraded.
+      - dependency-name: '@vitejs/plugin-react'
+        update-types: ['version-update:semver-major']
 
   - package-ecosystem: github-actions
     directory: /
