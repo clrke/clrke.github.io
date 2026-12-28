@@ -2,6 +2,16 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
+    <script>
+      // GitHub Pages won't enforce HTTPS here (no certificate is issued for
+      // this site), so send plain-HTTP visits to the HTTPS address.
+      if (
+        location.protocol === 'http:' &&
+        location.hostname === 'clrke.github.io'
+      ) {
+        location.replace('https:' + location.href.slice('http:'.length))
+      }
+    </script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"

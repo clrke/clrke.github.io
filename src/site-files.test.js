@@ -1,5 +1,5 @@
 // @vitest-environment node
-import { describe, it, expect } from 'vitest'
+import { describe, it, expect, vi } from 'vitest'
 import { readFileSync } from 'node:fs'
 import { fileURLToPath } from 'node:url'
 
@@ -55,5 +55,38 @@ describe('published site files', () => {
       'https://x.com/clrkegpt'
     ])
     expect(JSON.stringify(person)).not.toMatch(/@gmail\.com|mailto:/)
+  })
+})
+
+describe('HTTPS redirect in index.html', () => {
+  const script = indexHtml.match(
+    /<script>\s*(\/\/ GitHub Pages won't enforce HTTPS[\s\S]*?)<\/script>/
+  )?.[1]
+
+  const visit = (href) => {
+    const url = new URL(href)
+    const location = {
+      href,
+      protocol: url.protocol,
+      hostname: url.hostname,
+      replace: vi.fn()
+    }
+    new Function('location', script)(location)
+    return location.replace
+  }
+
+  it('exists', () => {
+    expect(script).toBeTruthy()
+  })
+
+  it('sends plain-HTTP visits to HTTPS, keeping the path and hash', () => {
+    expect(visit('http://clrke.github.io/#projects')).toHaveBeenCalledWith(
+      'https://clrke.github.io/#projects'
+    )
+  })
+
+  it('leaves HTTPS and local development alone', () => {
+    expect(visit('https://clrke.github.io/')).not.toHaveBeenCalled()
+    expect(visit('http://localhost:5173/')).not.toHaveBeenCalled()
   })
 })
